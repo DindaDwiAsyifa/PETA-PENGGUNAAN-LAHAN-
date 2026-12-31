@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"penggunaan_lahan_d9ef7e6b_264b_4f78_b10d_e3481177a33a","permalink":"001","dataHash":"sha256:a38e682701ebb8b58bd6f55f38b5568b0335f22945467dd7ce8f4fb639df51ee","pbfHash":null,"pbfOptions":null,"outputKey":"penggunaanlahan_1"}]};
